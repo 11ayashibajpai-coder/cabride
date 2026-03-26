@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "809505390644",
+    "project_id": "elderly-cab-ride",
+    "storage_bucket": "elderly-cab-ride.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:809505390644:android:a368e365170cede10d4a61",
+        "android_client_info": {
+          "package_name": "com.example.cabride"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRQH3hEqOF1kMo-_RY0AVhGiAPxrJ5aD0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
